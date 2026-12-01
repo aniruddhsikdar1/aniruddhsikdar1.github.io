@@ -470,7 +470,12 @@ ninja.data = [{
           section: "News",},{id: "news-two-papers-accepted-to-eccv-2026-workshop-2nd-workshop-on-multimodal-reasoning-and-slow-thinking-in-the-large-model-era-crompt-cross-modal-prompting-for-adverse-weather-zero-shot-generalization-and-pixel2perspective-multi-modal-amp-amp-multi-view-vlm-benchmark",
           title: 'Two papers accepted to ECCV 2026 Workshop (2nd Workshop on Multimodal Reasoning and...',
           description: "",
-          section: "News",},{id: "projects-domain-generalization",
+          section: "News",},{id: "projects-ai-perception-engine",
+          title: 'AI Perception Engine',
+          description: "Sim-to-real generalization for deep learning models applied to large-scale aerial imagery.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/10_project/";
+            },},{id: "projects-domain-generalization",
           title: 'Domain Generalization',
           description: "Learning models that generalize to unseen target domains without target data during training.",
           section: "Projects",handler: () => {
